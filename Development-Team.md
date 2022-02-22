@@ -27,6 +27,8 @@
 [![Linkedin Badge](https://img.shields.io/badge/-Kaua-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kau%C3%A3-walbon-santos-borgarelli-tavares-5bb67220a/)](https://www.linkedin.com/in/kau%C3%A3-walbon-santos-borgarelli-tavares-5bb67220a/)
 [![GitHub](https://img.shields.io/badge/-@Borgarelli-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/Borgarelli)
 
-8. Camila de Fátima Ferreira Pacheco (DEV)
+8. Camila de Fátima Ferreira Pacheco (DEV) <br>
+[![Linkedin Badge](https://img.shields.io/badge/-Camilla-blue?style=flat-square&logo=Linkedin&logoColor=white&link=www.linkedin.com/in/camilaffpacheco)](www.linkedin.com/in/camilaffpacheco)
+[![GitHub](https://img.shields.io/badge/-@camilaffpacheco-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/camilaffpacheco)
 
 9. Breno Moura (DEV)- [GitHub](https://github.com/breno-moura) 
