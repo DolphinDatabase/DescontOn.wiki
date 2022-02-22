@@ -23,7 +23,9 @@
 [![Linkedin Badge](https://img.shields.io/badge/-Jose-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/jos%C3%A9-maria-reis-dos-santos-6ab656214/)](https://www.linkedin.com/in/jos%C3%A9-maria-reis-dos-santos-6ab656214/)
 [![GitHub](https://img.shields.io/badge/-@Jose-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/Jose0588)
 
-7. Kauã Walbon Santos Borgarelli Tavares (DEV) - [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-walbon-santos-borgarelli-tavares-5bb67220a/), [GitHub](https://github.com/Borgarelli)
+7. Kauã Walbon Santos Borgarelli Tavares (DEV) <br>
+[![Linkedin Badge](https://img.shields.io/badge/-Kaua-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kau%C3%A3-walbon-santos-borgarelli-tavares-5bb67220a/)](https://www.linkedin.com/in/kau%C3%A3-walbon-santos-borgarelli-tavares-5bb67220a/)
+[![GitHub](https://img.shields.io/badge/-@Borgarelli-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/Borgarelli)
 
 8. Camila de Fátima Ferreira Pacheco (DEV)
 
