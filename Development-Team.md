@@ -19,7 +19,9 @@
 [![Linkedin Badge](https://img.shields.io/badge/-Guilherme-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/guilherme-akinyele/)](https://www.linkedin.com/in/guilherme-akinyele/)
 [![GitHub](https://img.shields.io/badge/-@GuilhermeAkinyele-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/gui-akinyele)
 
-6. José Maria Reis dos Santos (DEV) - [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-maria-reis-dos-santos-6ab656214/), [GitHub](https://github.com/Jose0588) 
+6. José Maria Reis dos Santos (DEV) <br>
+[![Linkedin Badge](https://img.shields.io/badge/-Jose-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/jos%C3%A9-maria-reis-dos-santos-6ab656214/)](https://www.linkedin.com/in/jos%C3%A9-maria-reis-dos-santos-6ab656214/)
+[![GitHub](https://img.shields.io/badge/-@Jose-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/Jose0588)
 
 7. Kauã Walbon Santos Borgarelli Tavares (DEV) - [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-walbon-santos-borgarelli-tavares-5bb67220a/), [GitHub](https://github.com/Borgarelli)
 
