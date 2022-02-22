@@ -15,7 +15,9 @@
 [![Linkedin Badge](https://img.shields.io/badge/-Beatriz-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/beatriz-medeiros-a98396202/)](https://www.linkedin.com/in/beatriz-medeiros-a98396202/)
 [![GitHub](https://img.shields.io/badge/-@beamedeiros-181717?style=flat-square&logo=GitHub&logoColor=white")](https://gist.github.com/beamedeiros)
   
-5. Guilherme Akinyele de Almeida (DEV) - [LinkedIn](https://www.linkedin.com/in/guilherme-akinyele/), [GitHub](https://github.com/gui-akinyele)
+5. Guilherme Akinyele de Almeida (DEV) <br>
+[![Linkedin Badge](https://img.shields.io/badge/-Guilherme-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/guilherme-akinyele/)](https://www.linkedin.com/in/guilherme-akinyele/)
+[![GitHub](https://img.shields.io/badge/-@GuilhermeAkinyele-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/gui-akinyele)
 
 6. José Maria Reis dos Santos (DEV) - [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-maria-reis-dos-santos-6ab656214/), [GitHub](https://github.com/Jose0588) 
 
