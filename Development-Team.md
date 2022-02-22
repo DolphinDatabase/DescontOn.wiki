@@ -1,6 +1,6 @@
 1. Leandro Massafera Vieira (P.O) <br>
-[![Linkedin Badge](https://img.shields.io/badge/-Leandro-blue?style=flat-square&logo=Linkedin&logoColor=white&link=http://linkedin.com/in/leandro-massafera)](http://linkedin.com/in/LEANDROMASSAFERA)
-[![GitHub](https://img.shields.io/badge/-@Leandromassafera-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/Leandro-massafera)
+[![Linkedin Badge](https://img.shields.io/badge/-Leandro-blue?style=flat-square&logo=Linkedin&logoColor=white&link=http://linkedin.com/in/leandro-massafera)](http://linkedin.com/in/leandro-massafera)
+[![GitHub](https://img.shields.io/badge/-@Leandromassafera-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/LEANDROMASSAFERA)
 
 2. Neylkson Diniz Pereira (Scrum Master) <br>
 [![Linkedin Badge](https://img.shields.io/badge/-Neylkson-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/neylkson-diniz-a3b9396b/)](https://www.linkedin.com/in/neylkson-diniz-a3b9396b/)
