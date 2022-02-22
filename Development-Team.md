@@ -32,3 +32,5 @@
 [![GitHub](https://img.shields.io/badge/-@camilaffpacheco-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/camilaffpacheco)
 
 9. Breno Moura (DEV)- [GitHub](https://github.com/breno-moura) 
+[![Linkedin Badge](https://img.shields.io/badge/-Breno-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/breno-m-52a300141/)](https://www.linkedin.com/in/breno-m-52a300141/)
+[![GitHub](https://img.shields.io/badge/-@brenomoura-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/breno-moura)
