@@ -30,3 +30,6 @@
 [![Linkedin Badge](https://img.shields.io/badge/-Camilla-blue?style=flat-square&logo=Linkedin&logoColor=white&link=www.linkedin.com/in/camilaffpacheco)](www.linkedin.com/in/camilaffpacheco)
 [![GitHub](https://img.shields.io/badge/-@camilaffpacheco-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/camilaffpacheco)
 
+9. Pedro Motta Silva (DEV) <br>
+[![Linkedin Badge](https://img.shields.io/badge/-Pedro-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/pedro-motta-7471021a9)](https://www.linkedin.com/in/pedro-motta-7471021a9)
+[![GitHub](https://img.shields.io/badge/-@pdrMottaS-181717?style=flat-square&logo=GitHub&logoColor=white")](https://github.com/pdrMottaS)
